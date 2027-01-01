@@ -141,7 +141,7 @@ YAML         10 mins         ▒░░░░░░░░░░░░░░░░
 <!--END_SECTION:waka-->
 
 <!--START_SECTION:lapras-card-->
-<p ><a href="https://lapras.com/public/kawamataryo" target="_blank" rel="noopener noreferrer"><img alt="kawamataryo's tech score on LAPRAS is 4.64 out of 5.0 (top 0.06% of engineers). Breakdown: GitHub 4.199999809265137, Tech articles 4.429999828338623, Tech events 4.300000190734863, Tag count 4." src="https://lapras-card-generator.vercel.app/api/svg?type=tech&e=4.64&ep=0.06&g=4.199999809265137&ta=4.429999828338623&te=4.300000190734863&tg=4&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=en" width="350" ></a></p>
+<p ><a href="https://lapras.com/public/kawamataryo" target="_blank" rel="noopener noreferrer"><img alt="kawamataryo's tech score on LAPRAS is 4.67 out of 5.0 (top 0.05% of engineers). Breakdown: GitHub 4.199999809265137, Tech articles 4.510000228881836, Tech events 4.300000190734863, Tag count 4." src="https://lapras-card-generator.vercel.app/api/svg?type=tech&e=4.67&ep=0.05&g=4.199999809265137&ta=4.510000228881836&te=4.300000190734863&tg=4&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=en" width="350" ></a></p>
 <!--END_SECTION:lapras-card-->
 
 
